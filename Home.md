@@ -14,7 +14,7 @@ For testing the IR, I used a LED, a resistor and a button.
 
 Then do the connection job and upload the verified code. 
 
-https://github.com/GHaoM/remoteControl/blob/master/IMG_0796.JPG
+![](https://github.com/GHaoM/remoteControl/blob/master/IMG_0796.JPG)
 
 In the same while, you could hear the continuous tone from the buzzer. The flame sensor or IR sensor reflects around 400-900 on the serial monitor. For the convenience of the test, I declare the value to 1000. If I cover the sensor, the value is going to rise to 1000 and more. And the beep sound appears which is to make a reflection about detecting the signal.
 
